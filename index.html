@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>UHG Hazard Map</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    .container { position: relative; display: inline-block; }
+    .hotspot {
+      position: absolute;
+      width: 60px; height: 20px;
+      background: transparent;
+      cursor: pointer;
+    }
+    .popup {
+      display: none;
+      position: absolute;
+      background: #fff;
+      border: none;
+      padding: 10px;
+      width: 300px;
+      box-shadow: 2px 2px 5px #aaa;
+      z-index: 10;
+    }
+    .popup img { width: 100%; margin-top: 5px; }
+    .close {
+      color: red;
+      cursor: pointer;
+      float: right;
+    }
+  </style>
+</head>
+<body>
+  <h2>Ухаахудаг уурхайн геотехникийн аюултай бүсийн интерактив зураг</h2>
+  <div class="container">
+    <!-- Суурь зураг -->
+    <img src="PLAN.JPG" width="1000">
+
+    <!-- GT Hazard-8 -->
+    <div class="hotspot" style="left:306.9px; top:761.4px;" onclick="document.getElementById('haz8').style.display='block'"></div>
+    <div id="haz8" class="popup" style="left:448.58px; top:515.08px;">
+      <span class="close" onclick="document.getElementById('haz8').style.display='none'">[x]</span>
+      <h3>GT Hazard-8</h3>
+      <p>Өмнөд хананд тогтворгүй бүс<br>Crack ~120 м урт, суулт 30 см</p>
+      <img src="hazard8.jpg" alt="Hazard-8 зураг">
+    </div>
+
+    <!-- GT Hazard-1A -->
+    <div class="hotspot" style="left:XXXpx; top:YYYpx;" onclick="document.getElementById('haz1a').style.display='block'"></div>
+    <div id="haz1a" class="popup" style="left:XXXpx; top:YYYpx;">
+      <span class="close" onclick="document.getElementById('haz1a').style.display='none'">[x]</span>
+      <h3>GT Hazard-1A</h3>
+      <p>Баруун хананд<br>Rockfall hazard, Crack 40 м</p>
+      <img src="hazard1a.jpg" alt="Hazard-1A зураг">
+    </div>
+
+    <!-- GT Hazard-1B -->
+    <div class="hotspot" style="left:XXXpx; top:YYYpx;" onclick="document.getElementById('haz1b').style.display='block'"></div>
+    <div id="haz1b" class="popup" style="left:XXXpx; top:YYYpx;">
+      <span class="close" onclick="document.getElementById('haz1b').style.display='none'">[x]</span>
+      <h3>GT Hazard-1B</h3>
+      <p>Өмнөд баруун бүс<br>Crack 20 м, суулт 15 см</p>
+      <img src="hazard1b.jpg" alt="Hazard-1B зураг">
+    </div>
+
+    <!-- GT Hazard-21 -->
+    <div class="hotspot" style="left:XXXpx; top:YYYpx;" onclick="document.getElementById('haz21').style.display='block'"></div>
+    <div id="haz21" class="popup" style="left:XXXpx; top:YYYpx;">
+      <span class="close" onclick="document.getElementById('haz21').style.display='none'">[x]</span>
+      <h3>GT Hazard-21</h3>
+      <p>Баруун хойд хэсэг<br>Minor cracking, monitoring required</p>
+      <img src="hazard21.jpg" alt="Hazard-21 зураг">
+    </div>
+
+    <!-- GT Hazard-23 -->
+    <div class="hotspot" style="left:XXXpx; top:YYYpx;" onclick="document.getElementById('haz23').style.display='block'"></div>
+    <div id="haz23" class="popup" style="left:XXXpx; top:YYYpx;">
+      <span class="close" onclick="document.getElementById('haz23').style.display='none'">[x]</span>
+      <h3>GT Hazard-23</h3>
+      <p>Урд зүүн бүс<br>Cracks + Water seepage</p>
+      <img src="hazard23.jpg" alt="Hazard-23 зураг">
+    </div>
+
+    <!-- GT Hazard-24 -->
+    <div class="hotspot" style="left:XXXpx; top:YYYpx;" onclick="document.getElementById('haz24').style.display='block'"></div>
+    <div id="haz24" class="popup" style="left:XXXpx; top:YYYpx;">
+      <span class="close" onclick="document.getElementById('haz24').style.display='none'">[x]</span>
+      <h3>GT Hazard-24</h3>
+      <p>Central slope zone<br>Crack ~25 м, суулт 10 см</p>
+      <img src="hazard24.jpg" alt="Hazard-24 зураг">
+    </div>
+
+    <!-- GT Hazard-26 -->
+    <div class="hotspot" style="left:XXXpx; top:YYYpx;" onclick="document.getElementById('haz26').style.display='block'"></div>
+    <div id="haz26" class="popup" style="left:XXXpx; top:YYYpx;">
+      <span class="close" onclick="document.getElementById('haz26').style.display='none'">[x]</span>
+      <h3>GT Hazard-26</h3>
+      <p>Хойд бүс<br>Potential slope failure zone</p>
+      <img src="hazard26.jpg" alt="Hazard-26 зураг">
+    </div>
+
+  </div>
+</body>
+</html>
